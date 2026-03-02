@@ -1,4 +1,4 @@
-## 📈 *Tech Stock Analysis Dashboard (Apple, Google, Amazon, Microsoft)*
+## 📈 *Financial Time-Series Analysis(Apple, Google, Amazon, Microsoft)*
 
 
 A dynamic stock market dashboard created using Python to analyze and visualize stock performance of 4 major S&P 500 tech companies — Apple, Google, Amazon, and Microsoft. The dashboard presents key financial trends like moving averages, daily returns, and resampled closing prices.
